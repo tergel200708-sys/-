@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Нийгмийн ухаан 8-р анги</title>
+<meta name="claude:search" content="8-р ангийн нийгмийн ухааны цахим анги. Ирц, хуваарь, дүн, даалгавар, хөтөлбөр, зарлал, сурах бичиг, подкаст, цахим хичээл, хугацаатай шалгалт, санал хүсэлт. Хажуугийн цэс, самбар бүхий бүдэг нил ягаан загвартай.">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#c6aabd;--shell:#f4ebe4;--side:#e8dbd8;--card:#e0cfd5;--item:#f4ebe4;--ink:#4a3447;--acc:#8d7087;--on:#fff;--line:#a98da2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1d151c;--shell:#2a2029;--side:#33262f;--card:#3f303c;--item:#2f232d;--ink:#f1e4ec;--acc:#b794ae;--on:#21171f;--line:#765e70;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1d151c;--shell:#2a2029;--side:#33262f;--card:#3f303c;--item:#2f232d;--ink:#f1e4ec;--acc:#b794ae;--on:#21171f;--line:#765e70;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Onest,system-ui,sans-serif}
+.wrap{max-width:1040px;margin:12px auto 90px;background:var(--shell);border-radius:18px;overflow:hidden}
+aside{background:var(--side);padding:16px 12px}
+header b{display:block;font-size:1.3rem;color:var(--acc);margin-bottom:10px}
+header div{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
+.col{padding:16px;min-width:0}
+h1{font-size:1.5rem;font-weight:400;text-transform:uppercase;margin:0 0 14px;overflow-wrap:anywhere}
+h2{font-size:1.25rem;margin:0 0 12px}h3{margin:0 0 8px;font-size:1rem;font-weight:500}
+button,input,textarea{font:inherit;color:var(--ink);background:var(--item);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--acc)}
+nav button{border:0;background:transparent;font-size:.8rem;padding:8px 4px}
+nav button span{display:block;font-size:1.2rem}
+nav button[aria-pressed=true]{background:var(--shell);font-weight:600}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 12px}
+.box .box,.row{background:var(--item)}
+.row{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:30px;padding:8px 14px;margin-top:8px}
+.row b{font-size:1.2rem;font-weight:500;min-width:30px}
+input[type=text],textarea,input[type=file]{width:100%;margin:6px 0}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid var(--line);padding:9px 2px}tr:last-child td{border:0}td:last-child{text-align:right}
+.cal td,.cal th,.cal td:last-child{text-align:center;border:0;padding:3px 0;font-size:.8rem}.cal .on{background:var(--acc);color:var(--on);border-radius:50%}
+.av{display:inline-grid;place-items:center;width:34px;height:34px;margin-right:8px;border-radius:50%;background:var(--acc);color:var(--on);font-weight:600}
+audio{width:100%}label{display:block;padding:4px 0}
+.dash{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}.dash .box{margin:0}
+.rings{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{background:var(--acc);color:var(--on);border-radius:14px;padding:10px 4px;text-align:center;font-size:.8rem}
+.ring{width:72px;aspect-ratio:1;margin:8px auto 0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(closest-side,var(--acc) 76%,transparent 78%),conic-gradient(var(--c) var(--p),#ffffff30 0);font-size:1rem}
+@media(min-width:760px){.wrap{display:grid;grid-template-columns:200px minmax(0,1fr)}nav{grid-template-columns:1fr}nav button{text-align:left}nav button span{display:inline;margin-right:10px;font-size:1rem}
+.dash{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 150px}.wide{grid-column:span 2}.rings{grid-column:3;grid-row:1/4;grid-template-columns:1fr;align-content:start}}
+/* гэрэл, гялбаа */
+.wrap{box-shadow:0 0 32px #fff8,0 0 70px #e9a8e066}
+.box{box-shadow:0 0 14px #d99bd655,inset 0 1px 0 #fff6}
+.tile{box-shadow:0 0 18px #d48fd088}.ring{filter:drop-shadow(0 0 6px var(--c))}
+nav button[aria-pressed=true],.cal .on{box-shadow:0 0 14px #e59be0}
+h1{text-shadow:0 0 12px #e59be0aa}
+button:hover{box-shadow:0 0 12px #e59be0}
+header b::after{content:" ✨"}
+body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;background:radial-gradient(circle,#fff 0 1.5px,#f5b8ee88 2.5px,transparent 5px) 0 0/137px 173px;animation:twinkle 2.8s ease-in-out infinite}
+body::after{background-position:71px 89px;background-size:191px 149px;animation-delay:-1.4s}
+@keyframes twinkle{0%,100%{opacity:.1}50%{opacity:.8}}
+@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none;opacity:.35}}
+#cb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border:0;border-radius:50%;background:linear-gradient(135deg,#c56fb5,#6f5a9e);color:#fff;font-size:1.6rem;box-shadow:0 0 18px #e59be0;z-index:11}
+#cp{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:min(360px,calc(100vw - 24px));height:min(500px,calc(100dvh - 110px));display:flex;flex-direction:column;gap:8px;background:var(--shell);border:1px solid var(--line);border-radius:18px;padding:12px;z-index:11;box-shadow:0 0 24px #0005}
+#cm{flex:1;overflow:auto}#cm p{margin:6px 0;padding:8px 12px;border-radius:14px;background:var(--card);white-space:pre-wrap;width:fit-content;max-width:90%}#cm .me{margin-left:auto;background:var(--acc);color:var(--on)}
+#cc{display:flex;gap:6px;overflow-x:auto;flex:none}#cc button{white-space:nowrap;font-size:.8rem}#ci{display:flex;gap:6px}#ci input{flex:1;min-width:0;margin:0;font-size:16px}
+/* тод өнгө */
+:root,:root[data-theme=light]{--bg:#c9a7ff;--shell:#fff5fd;--side:#f6e1ff;--card:#ffe0f4;--item:#fff;--ink:#33104a;--acc:#a81fc4;--on:#fff;--line:#ee8fe0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1a0630;--shell:#260c40;--side:#34115a;--card:#431669;--item:#2c0e4a;--ink:#ffeafd;--acc:#ff6fe0;--on:#2a0636;--line:#b44fd6}}
+:root[data-theme=dark]{--bg:#1a0630;--shell:#260c40;--side:#34115a;--card:#431669;--item:#2c0e4a;--ink:#ffeafd;--acc:#ff6fe0;--on:#2a0636;--line:#b44fd6}
+body{background:linear-gradient(135deg,var(--bg),#ff8fd0 50%,#7fd8ff) fixed}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body{background:linear-gradient(135deg,#1a0630,#4a0d52 50%,#082f52) fixed}}
+:root[data-theme=dark] body{background:linear-gradient(135deg,#1a0630,#4a0d52 50%,#082f52) fixed}
+.tile{background:linear-gradient(150deg,#8b2be2,#d6249f);color:#fff}
+.ring{background:radial-gradient(closest-side,#7a1fa8 76%,transparent 78%),conic-gradient(var(--c) var(--p),#ffffff40 0)}
+.box{box-shadow:0 0 18px #ff5fd577,inset 0 1px 0 #fff8}
+#cb{background:linear-gradient(135deg,#ff3db8,#7b3dff,#12b5ff);box-shadow:0 0 24px #ff5fd5}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside><header><b>Нийгмийн ухаан 8</b></header><nav id="nav" aria-label="Цэс"></nav></aside>
+<div class="col"><h1 id="hi"></h1><main id="view"></main></div>
+</div>
+<button id="cb" aria-label="Class Assistant нээх">✦</button>
+<section id="cp" hidden aria-label="Class Assistant"><small><b>Class Assistant</b> — AI demo, зөвхөн энэ сайтын мэдээллээс хариулна</small><div id="cm" aria-live="polite"></div><div id="cc"></div><div id="ci"><input type="text" id="cq" aria-label="Асуулт" placeholder="Асуултаа бичнэ үү"><button id="cs">Илгээх</button></div></section>
+<script>
+const $=s=>document.querySelector(s);
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const box=(t,b)=>`<div class="box"><h3>${t}</h3>${b}</div>`;
+const table=r=>`<div class="box"><table>${r.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join("")}</tr>`).join("")}</table></div>`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+const lessons=[["Би ба нийгэм","Хүн гэр бүл, хамт олон дунд төлөвшинө. Хэм хэмжээ харилцааг зохицуулна."],["Төр ба иргэн","Монголд төрийн эрх ард түмний мэдэлд байна. УИХ хууль батална."],["Эрх зүй ба хүний эрх","Үндсэн хуулийн хоёрдугаар бүлэг хүний эрх, эрх чөлөөг баталгаажуулна."],["Эдийн засаг","Хэрэгцээ хязгааргүй, нөөц хязгаартай тул бид сонголт хийдэг."]];
+const Q=[["Монгол Улсын хамгийн дээд хүчинтэй хууль аль нь вэ?",["Үндсэн хууль","Иргэний хууль","Эрүүгийн хууль"],0],["Монгол Улсад хууль батлах байгууллага аль нь вэ?",["Засгийн газар","Улсын Их Хурал","Улсын дээд шүүх"],1],["Одоогийн Үндсэн хууль хэдэн онд батлагдсан бэ?",["1924","1960","1992"],2],["Нөөц хязгаартай үед хүн юу хийх шаардлагатай болдог вэ?",["Сонголт","Сонгууль","Гэрээ"],0],["Бичигдээгүй хэм хэмжээ аль нь вэ?",["Хууль","Ёс заншил","Тогтоол"],1]];
+let timer;
+const seed=[{"id": 1, "topic": "Үндсэн хууль", "keys": "дээд хууль 1992", "text": "Үндсэн хууль бол улсын дээд хууль. Одоогийн Үндсэн хуулийг 1992 оны 1-р сарын 13-нд баталсан."}, {"id": 2, "topic": "Улсын Их Хурал", "keys": "УИХ парламент гишүүн хууль батлах", "text": "УИХ бол хууль тогтоох дээд байгууллага. 126 гишүүнтэй, 4 жилийн хугацаатай сонгогдоно."}, {"id": 3, "topic": "Засгийн газар", "keys": "Ерөнхий сайд яам гүйцэтгэх", "text": "Засгийн газар бол төрийн гүйцэтгэх дээд байгууллага. Ерөнхий сайд тэргүүлж, хуулийг хэрэгжүүлнэ."}, {"id": 4, "topic": "Шүүх эрх мэдэл", "keys": "шүүгч маргаан шударга", "text": "Шүүх эрх мэдлийг зөвхөн шүүх хэрэгжүүлнэ. Шүүх хуулийн дагуу маргаан, хэргийг шийдвэрлэнэ."}, {"id": 5, "topic": "Ерөнхийлөгч", "keys": "төрийн тэргүүн сонгууль", "text": "Ерөнхийлөгч бол төрийн тэргүүн, ард түмний эв нэгдлийг илэрхийлэгч. 6 жилээр, зөвхөн нэг удаа сонгогдоно."}, {"id": 6, "topic": "Хүний эрх, үүрэг", "keys": "эрх чөлөө иргэн үүрэг", "text": "Эрх бол хүний эдэлж болох боломж (жишээ нь сурч боловсрох). Үүрэг бол заавал биелүүлэх зүйл (жишээ нь хууль дээдлэх)."}, {"id": 7, "topic": "Сонгууль", "keys": "санал өгөх сонгогч нас", "text": "Сонгуулиар иргэд төлөөлөгчөө сонгоно. Монголд 18 нас хүрсэн иргэн санал өгнө."}, {"id": 8, "topic": "Нийгмийн хэм хэмжээ", "keys": "ёс заншил хууль дүрэм", "text": "Хэм хэмжээ бол хүмүүсийн харилцааг зохицуулах дүрэм. Хуулийг төрөөс тогтоодог, ёс заншил уламжлалаар тогтдог."}, {"id": 9, "topic": "Эдийн засгийн сонголт", "keys": "хэрэгцээ нөөц хомсдол", "text": "Хэрэгцээ хязгааргүй, нөөц хязгаартай. Тиймээс бид сонголт хийдэг."}, {"id": 10, "topic": "Эрэлт, нийлүүлэлт", "keys": "үнэ зах зээл худалдан авагч", "text": "Эрэлт бол худалдан авагчийн авах хүсэл, чадвар. Нийлүүлэлт бол худалдагчийн санал болгох хэмжээ. Энэ хоёр үнэд нөлөөлнө."}];
+let notes=load("notes",seed);
+const P={
+"Самбар":v=>{const n=new Date(),y=n.getFullYear(),m=n.getMonth(),first=(new Date(y,m,1).getDay()+6)%7,len=new Date(y,m+1,0).getDate();
+ const cells=[...Array(first).fill(""),...Array.from({length:len},(_,i)=>i+1)];let weeks="";
+ for(let i=0;i<cells.length;i+=7)weeks+="<tr>"+Array.from({length:7},(_,j)=>`<td class="${cells[i+j]===n.getDate()?"on":""}">${cells[i+j]||""}</td>`).join("")+"</tr>";
+ const S={1:"09:00 Хичээл, 201 тоот",3:"10:40 Хичээл, 201 тоот",5:"14:00 Цахим давтлага"};let next="",c=0;
+ for(let i=0;c<3;i++){const d=new Date(y,m,n.getDate()+i);if(S[d.getDay()]){next+=`<div class="row"><b>${d.getDate()}</b><span>${S[d.getDay()]}</span></div>`;c++}}
+ const ring=(t,p,col)=>`<div class="tile">${t}<div class="ring" style="--p:${p}%;--c:${col}">${p}%</div></div>`;
+ const sc=load("score",null);
+ v.innerHTML=`<div class="dash">`+box("Зарлал",`<div class="row">📝 Улирлын шалгалт: дараагийн долоо хоногт</div><div class="row">👪 Эцэг эхийн уулзалт: Бямба 14:00</div>`)+box("Хичээлийн сэдэв",lessons.map((l,i)=>`<div class="row"><b>${i+1}</b>${l[0]}</div>`).join(""))
+ +`<div class="rings">${ring("Явц",85,"#f08aa4")}${ring("Даалгавар",90,"#9fd6d3")}${sc===null?ring("Идэвх",95,"#ffd27a"):ring("Шалгалт",sc,"#ffd27a")}</div>`
+ +`<div class="box wide"><h3>Миний хуваарь, ${y} оны ${m+1}-р сар</h3><table class="cal"><tr>${["Да","Мя","Лх","Пү","Ба","Бя","Ня"].map(d=>`<th>${d}</th>`).join("")}</tr>${weeks}</table>${next}</div></div>`},
+"Ирц":v=>{const a=load("att",{}),names=["Зоригоо","Тэргэл","Намуун","Эгшиг","Хүслэн","Учрал"],d=new Date().toLocaleDateString("sv");
+ v.innerHTML=`<p>${d}. Төлөвийг дарж солино.</p>`+table(names.map((n,i)=>[`<span class="av" aria-hidden="true">${n[0]}</span>${n}`,`<button data-i="${i}">${a[d+i]||"Ирсэн"}</button>`]))+`<p id="sum"></p>`;
+ if(user.role!=="Багш"){v.querySelectorAll("[data-i]").forEach(b=>b.disabled=true);v.querySelector("p").textContent=d+". Ирцийг зөвхөн багш өөрчилнө."}
+ const sum=()=>{const t=[...v.querySelectorAll("[data-i]")].map(b=>b.textContent);$("#sum").textContent=["Ирсэн","Чөлөөтэй","Тасалсан"].map(s=>`${s}: ${t.filter(x=>x===s).length}`).join(", ")};
+ v.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{const s=["Ирсэн","Чөлөөтэй","Тасалсан"];b.textContent=a[d+b.dataset.i]=s[(s.indexOf(b.textContent)+1)%3];save("att",a);sum()});sum()},
+"Хуваарь":v=>v.innerHTML=table([["Даваа","09:00–09:40","201 тоот"],["Лхагва","10:40–11:20","201 тоот"],["Баасан","Давтлага 14:00","Цахим"]]),
+"Дүн":v=>{const s=load("score",null);v.innerHTML=table([["Явцын сорил","85%"],["Гэрийн даалгавар","90%"],["Ангийн идэвх","95%"],["Цахим шалгалт",s===null?"Өгөөгүй":s+"%"]])},
+"Даалгавар":v=>{v.innerHTML=box("Үндсэн хуулиас гурван эрх, гурван үүрэг түүж бичих",`<textarea id="hw" rows="6" aria-label="Хариулт"></textarea><button id="hs">Ноорог хадгалах</button> <span id="hm"></span>`);$("#hw").value=load("hw","");$("#hs").onclick=()=>{save("hw",$("#hw").value);$("#hm").textContent="Хадгаллаа"}},
+"Хөтөлбөр":v=>v.innerHTML=lessons.map((l,i)=>box(`${["I","II","III","IV"][i]} улирал: ${l[0]}`,"")).join(""),
+"Зарлал":v=>v.innerHTML=box("Улирлын шалгалт","<p>Дараагийн долоо хоногт болно. Дөрвөн сэдвээ давтаарай.</p>")+box("Эцэг эхийн уулзалт","<p>Бямба гарагт 14:00 цагт.</p>"),
+"Сурах бичиг":v=>v.innerHTML=lessons.map(l=>box(l[0]+": хураангуй",`<p>${l[1]}</p>`)).join(""),
+"Подкаст":v=>{v.innerHTML=box("Podcast Futsal (7 минут)",`<p>Зочин, хөтлөгч хоёрын яриа. Бичлэгийн файлаа сонгоод үзнэ үү.</p><input type="file" accept="video/*,audio/*" id="af" aria-label="Подкастын файл"><video controls playsinline id="au" style="width:100%" hidden></video>`);$("#af").onchange=e=>{const f=e.target.files[0];if(f){$("#au").src=URL.createObjectURL(f);$("#au").hidden=false}}},
+"Цахим хичээл":v=>{v.innerHTML=box("Чингис хаан ба Их Монгол Улс (6 минут)",`<input type="file" accept="video/*" id="vf" aria-label="Хичээлийн видео"><video controls playsinline id="vv" style="width:100%" hidden></video><p><b>Конспект:</b> 1206 онд Их Хуралдайгаар Чингис хаан цол өргөмжлөв. Цэргийг арав, зуу, мянга, түмнээр зохион байгуулав. Их засаг хууль, өртөө, бичиг үсэг, шашны хүлцэл нь төрийг бэхжүүлэв.</p>`)+lessons.map(l=>`<details class="box"><summary>${l[0]}</summary><p>${l[1]}</p></details>`).join("");$("#vf").onchange=e=>{const f=e.target.files[0];if(f){$("#vv").src=URL.createObjectURL(f);$("#vv").hidden=false}}},
+"Шалгалт":v=>{v.innerHTML=box("Нэгдсэн шалгалт",`<p>5 асуулт, 10 минут.</p><button id="st">Шалгалт эхлүүлэх</button>`);$("#st").onclick=()=>{let left=600;
+ v.innerHTML=`<p id="tm" aria-live="off"></p>`+Q.map((q,i)=>`<fieldset class="box"><legend>${i+1}. ${q[0]}</legend>${q[1].map((o,n)=>`<label><input type="radio" name="q${i}" value="${n}"> ${o}</label>`).join("")}</fieldset>`).join("")+`<button id="end">Шалгалт дуусгах</button><p id="rs" role="status"></p>`;
+ const end=()=>{clearInterval(timer);let c=0;Q.forEach((q,i)=>{const x=v.querySelector(`[name=q${i}]:checked`);if(x&&+x.value===q[2])c++});save("score",c*20);v.querySelectorAll("input,#end").forEach(x=>x.disabled=true);$("#rs").textContent=`Оноо: ${c}/5 (${c*20}%)`};
+ const tick=()=>{$("#tm").textContent=`Үлдсэн хугацаа: ${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`;if(left--<=0)end()};
+ $("#end").onclick=end;tick();timer=setInterval(tick,1000)}},
+"Санал хүсэлт":v=>{v.innerHTML=box("Багшид хэлэх санал",`<input type="text" id="fn" placeholder="Таны нэр"><textarea id="ft" rows="4" placeholder="Санал хүсэлт"></textarea><button id="fs">Энэ төхөөрөмжид хадгалах</button><p>Энэ санал багшид автоматаар очихгүй.</p>`)+`<div id="fl"></div>`;
+ const list=()=>$("#fl").innerHTML=load("fb",[]).map(f=>box(esc(f[0]||"Нэргүй"),`<p>${esc(f[1])}</p>`)).join("");
+ $("#fs").onclick=()=>{const t=$("#ft").value.trim();if(!t)return;save("fb",[...load("fb",[]),[$("#fn").value,t]]);$("#ft").value="";list()};list()},
+"Тоглоом":v=>{const F=[["Их Монгол Улс 1206 онд байгуулагдсан",1],["Одоогийн Үндсэн хууль 1924 онд батлагдсан",0],["Монгол Улсад хууль батлах байгууллага нь УИХ",1],["Монгол Улс 1961 онд НҮБ-ын гишүүн болсон",1],["Хүний хэрэгцээ хязгаартай, нөөц хязгааргүй",0],["Сонгуульд санал өгөх нас 16",0],["Хүннү гүрний үед Модун шаньюй төр барьж байсан",1],["Аравтын тогтолцоо нь цэргийн зохион байгуулалт",1],["Ёс заншил бол УИХ-аас баталсан хууль",0],["Үндсэн хууль бол улсын дээд хууль",1],["Ардчилсан хувьсгал 1990 онд өрнөсөн",1],["Шүүхийн үүрэг нь хууль батлах",0]];
+ v.innerHTML=box("Морин уралдаан",`<p>30 секундэд үнэн, худлыг таагаарай. Дараалан зөв хариулбал оноо өснө, буруу бол 2 секунд хасна.</p><div style="font-size:2rem;border-bottom:3px dashed var(--line)"><span id="hr" style="display:inline-block;transition:margin .3s;transform:scaleX(-1)">🐎</span><span style="float:right">🏁</span></div><p id="st" role="status">Дээд оноо: ${load("best",0)}</p><p id="gq" style="min-height:3em;font-weight:600"></p><button id="t" hidden>👍 Үнэн</button> <button id="f" hidden>👎 Худал</button> <button id="go2">Эхлэх</button>`);
+ let time,pts,combo,cur,msg;const t=$("#t"),f=$("#f"),g=$("#go2");
+ const next=()=>{let n;do n=Math.floor(Math.random()*F.length);while(n===cur);cur=n;$("#gq").textContent=F[n][0]};
+ const draw=()=>$("#st").textContent=`⏱ ${time} сек, ⭐ ${pts} оноо. ${msg}`;
+ const end=()=>{clearInterval(timer);const best=Math.max(pts,load("best",0));save("best",best);t.hidden=f.hidden=true;g.hidden=false;g.textContent="Дахин тоглох";$("#gq").textContent=`Та ${pts} оноо авлаа. ${pts>=150?"🥇 Түрүү морь!":pts>=80?"🥈 Айргийн тав!":"Дахиад оролдоорой."}`;$("#st").textContent=`Дээд оноо: ${best}`};
+ const ans=a=>{if(F[cur][1]===a){combo++;pts+=10+(combo-1)*2;msg=`Зөв! 🔥${combo}`}else{combo=0;time=Math.max(0,time-2);msg="Буруу."}$("#hr").style.marginLeft=Math.min(pts/2,80)+"%";draw();time?next():end()};
+ t.onclick=()=>ans(1);f.onclick=()=>ans(0);
+ g.onclick=()=>{time=30;pts=combo=0;msg="";t.hidden=f.hidden=false;g.hidden=true;$("#hr").style.marginLeft="0";next();draw();timer=setInterval(()=>{time--;draw();if(time<=0)end()},1000)}},
+"Тэмдэглэл":v=>{v.innerHTML=box("Туслахын тэмдэглэл нэмэх",`<input type="text" id="nt" placeholder="Сэдэв" aria-label="Сэдэв"><textarea id="nx" rows="4" placeholder="Тайлбар" aria-label="Тайлбар"></textarea><button id="na">Нэмэх</button>`)+`<div id="nl"></div>`;
+ const list=()=>{$("#nl").replaceChildren(...notes.map(n=>{const d=document.createElement("div"),h=document.createElement("h3"),t=document.createElement("p"),x=document.createElement("button");d.className="box";h.textContent=n.topic;t.textContent=n.text;x.textContent="×";x.setAttribute("aria-label",n.topic+" устгах");x.onclick=()=>{notes=notes.filter(m=>m!==n);save("notes",notes);list()};d.append(h,t,x);return d}))};
+ $("#na").onclick=()=>{const t=$("#nt").value.trim(),x=$("#nx").value.trim();if(!t||!x)return;notes.push({id:Date.now(),topic:t,keys:t,text:x});save("notes",notes);$("#nt").value=$("#nx").value="";list()};list()}
+};
+function go(k){clearInterval(timer);const v=$("#view"),h=document.createElement("h2"),b=document.createElement("div");h.textContent=k;v.replaceChildren(h,b);P[k](b);document.querySelectorAll("#nav button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.k===k))}
+const I=["🏠","✅","🗓️","🏅","✏️","🧭","📢","📖","🎧","🎬","📝","💌","🐎","🤖"];
+for(const k in P){const b=document.createElement("button");const s=document.createElement("span");s.textContent=I[$("#nav").children.length];s.setAttribute("aria-hidden","true");b.dataset.k=k;b.append(s,k);b.onclick=()=>go(k);$("#nav").append(b)}
+const hidden={"Эцэг эх":["Шалгалт","Тоглоом","Тэмдэглэл","Даалгавар"],"Сурагч":["Тэмдэглэл"],"Багш":["Тоглоом"]};
+let user=load("user",null);if(user&&user.role==="Багш"&&!user.ok)user=null;
+const who=document.createElement("div");$("header").append(who);
+function enter(){const h=user&&hidden[user.role];
+ document.querySelectorAll("#nav button").forEach(b=>b.hidden=!h||h.includes(b.dataset.k));
+ $("#nav").style.display=h?"":"none";who.replaceChildren();
+ if(h){const out=document.createElement("button");out.textContent="Гарах";out.onclick=()=>{user=null;$("#cm").replaceChildren();save("user",null);enter()};const av=document.createElement("span");av.className="av";av.textContent=user.name[0];who.append(av,`${user.name} (${user.role})`,out);$("#hi").textContent=`Сайн уу, ${user.name}!`;go("Самбар");return}
+ clearInterval(timer);$("#hi").textContent="Цахим анги";
+ $("#view").innerHTML=`<h2>Нэвтрэх</h2>`+box("Нэрээ бичээд хэн болохоо сонгоно уу",`<input type="text" id="un" aria-label="Нэр" placeholder="Таны нэр">${["🎒 Сурагч","👨‍👩‍👧 Эцэг эх","👩‍🏫 Багш"].map(r=>`<button data-r="${r.slice(r.indexOf(" ")+1)}">${r}</button> `).join("")}<input type="text" id="pc" inputmode="numeric" autocomplete="off" placeholder="Багшийн код" aria-label="Багшийн код" style="-webkit-text-security:disc"><p id="le" role="alert"></p>`);
+ document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{const n=$("#un").value.trim();if(!n){$("#le").textContent="Эхлээд нэрээ бичнэ үү.";return}if(b.dataset.r==="Багш"&&$("#pc").value!=="12345678"){$("#le").textContent="Багшийн код буруу байна.";return}user={name:n,role:b.dataset.r,ok:1};save("user",user);enter()})}
+const STOP="юу вэ бэ гэж гэдэг бол нь ба болон энэ тэр ямар хэн хэзээ хаана яаж тухай надад байна the a an is are what".split(" ");
+const words=t=>[...new Set(t.toLowerCase().split(/[^a-zа-яёөү0-9]+/).filter(w=>w&&!STOP.includes(w)).map(w=>{const x=w.replace(/(ing|ed|es|s|ууд|үүд|ийн|ийг|аас|ээс|оос|өөс|ын|ыг)$/,"");return x.length>2?x:w}))];
+const same=(a,b)=>a===b||(Math.min(a.length,b.length)>2&&(a.startsWith(b)||b.startsWith(a)));
+const topics=()=>"Мэдэх сэдвүүд: "+notes.map(n=>n.topic).join("; ");
+function answer(q){const t=q.toLowerCase(),role=user?user.role:null,has=r=>r.test(t);
+ if(has(/холбоо барих|утас|имэйл|хаяг/))return "Холбоо барих мэдээллийг би өгөхгүй. Сургуулиасаа асуугаарай.";
+ if(has(/дүн|оноо|ирц|тасал/)){if(!role)return "Дүн, ирцийг харахын тулд нэвтэрнэ үү.";if(role!=="Багш")return "Зөвхөн өөрийн (хүүхдийнхээ) дүн, ирцийг «Дүн», «Ирц» хэсгээс харна уу. Бусдын мэдээллийг өгөхгүй. Одоогийн тоонууд жишээ өгөгдөл.";const a=load("att",{}),d=new Date().toLocaleDateString("sv"),x=Object.keys(a).filter(k=>k.startsWith(d)).map(k=>a[k]);return `Өнөөдөр: чөлөөтэй ${x.filter(v=>v==="Чөлөөтэй").length}, тасалсан ${x.filter(v=>v==="Тасалсан").length}. Дэлгэрэнгүйг «Ирц», «Дүн» хэсгээс харна уу.`}
+ if(has(/даалгавар|хугацаа/))return "Даалгавар: Үндсэн хуулиас гурван эрх, гурван үүрэг түүж бичих. Дуусах хугацаа сайтад заагаагүй.";
+ if(has(/хуваарь|хичээл хэзээ|тоот|багш/))return "Багш: Тэргэл. Даваа 09:00–09:40, Лхагва 10:40–11:20 (201 тоот), Баасан 14:00 цахим давтлага.";
+ if(has(/зарлал|мэдээ|шинэ|шалгалт|уулзалт/))return "Улирлын шалгалт дараагийн долоо хоногт. Эцэг эхийн уулзалт Бямба гарагт 14:00.";
+ if(has(/видео|подкаст|сурах бичиг|материал|нөөц сан/))return "«Сурах бичиг», «Цахим хичээл», «Подкаст» хэсгийг нээгээрэй.";
+ if(has(/тусла|сэдэв|сэдвүүд|юу мэдэх/))return topics();
+ const Q=words(q),R=notes.map(n=>{const T=words(n.topic),K=words(n.keys),X=words(n.text);let sc=0,hit=0,top=false;for(const w of Q){let v=0;if(T.some(y=>same(w,y))){v+=3;top=true}if(K.some(y=>same(w,y)))v+=2;if(X.some(y=>same(w,y)))v+=1;if(v)hit++;sc+=v}return{n,sc,ok:top||hit>1}}).filter(r=>r.ok).sort((a,b)=>b.sc-a.sc);
+ if(!R.length)return "Уучлаарай, үүнийг мэдэхгүй байна.\n"+topics();
+ return R[0].n.text+(R[1]&&R[1].sc>=R[0].sc*.6?"\nХолбоотой: "+R[1].n.topic:"")}
+function say(t,c){const p=document.createElement("p");p.textContent=t;if(c)p.className=c;$("#cm").append(p);$("#cm").scrollTop=$("#cm").scrollHeight;return p}
+function ask(q){q=q.trim();if(!q)return;say(q,"me");$("#cq").value="";const p=say("...");setTimeout(()=>{p.textContent=answer(q);$("#cm").scrollTop=$("#cm").scrollHeight},500)}
+$("#cb").onclick=()=>$("#cp").hidden=!$("#cp").hidden;
+$("#cs").onclick=()=>ask($("#cq").value);$("#cq").onkeydown=e=>{if(e.key==="Enter"&&!e.isComposing)ask(e.target.value)};
+["Үндсэн хууль","Хуваарь","Даалгавар","Зарлал","Сэдвүүд"].forEach(c=>{const b=document.createElement("button");b.textContent=c;b.onclick=()=>ask(c);$("#cc").append(b)});
+enter();
+</script>
+</body>
+</html>
